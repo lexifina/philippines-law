@@ -1,10 +1,11 @@
 # The Civil Code of the Philippines (Republic Act No. 386)
 
-Civil Code Â· 1 version, from 1950-08-30 (latest in force: 1950-08-30) Â· <https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/53360>
+Civil Code Â· 2 versions, from 1950-08-30 (latest in force: 1987-06-29) Â· <https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/53360>
 
 | Provision | File |
 | --- | --- |
 | Article 1 | [art-0001.md](art-0001.md) |
+| Article 2 | [art-0002.md](art-0002.md) |
 | Article 3 | [art-0003.md](art-0003.md) |
 | Article 4 | [art-0004.md](art-0004.md) |
 | Article 5 | [art-0005.md](art-0005.md) |
