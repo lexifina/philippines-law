@@ -1,0 +1,9 @@
+# Republic Act No. 1155: AN ACT AUTHORIZING THE APPROPRIATION OF THE SUM OF SIXTEEN MILLION NINE HUNDRED SIXTEEN THOUSAND SIX HUNDRED EIGHTY-THREE PESOS FOR SALARY ADJUSTMENTS AND AUTOMATIC SALARY INCREASES OF PUBLIC SCHOOL OFFICIALS, TEACHERS AND OTHER SCHOOL PERSONNEL OF THE BUREAU OF PUBLIC SCHOOLS AND WELFAREVILLE TEACHERS IN ACCORDANCE WITH THE PROVISIONS OF REPUBLIC ACT NUMBERED EIGHT HUNDRED FORTY-TWO
+
+RA 1155 · 1 versions, from 1954-07-01 (latest in force: 1954-07-01) · <https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/13528>
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Preamble | [preamble.md](preamble.md) | 0 |  |
+| Section 1 | [sec-001.md](sec-001.md) | 0 |  |
+| Section 2 | [sec-002.md](sec-002.md) | 0 |  |
