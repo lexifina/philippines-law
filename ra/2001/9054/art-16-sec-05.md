@@ -1,0 +1,2 @@
+# Article XVI, Section 5
+SEC. 5. Prohibition Against Employment of Military Personnel in Civil Service. - No member of the Armed Forces of the Philippines in the active service shall, at any time, be appointed or designated in any capacity to a civilian position in the Regional Government, including government-owned or -controlled corporations, or in any of their subsidiaries or instrumentalities within the autonomous region.

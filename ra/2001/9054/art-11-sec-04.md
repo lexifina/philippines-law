@@ -1,0 +1,2 @@
+# Article XI, Section 4
+SEC. 4. Urban Land, Land and Water Use. - Consistent with the Constitution, this Organic Act, and subject to ecological considerations, the Regional Government shall within one (1) year from the approval of this Organic Act, adopt and implement a comprehensive urban land reform and land and water use program, to ensure the just utilization of lands and waters within its jurisdiction.

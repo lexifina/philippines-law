@@ -1,0 +1,3 @@
+# Article VI, Section 4
+SEC. 4. Term of Office. - The members of the Regional Assembly, including the sectoral representatives, shall have a term of three (3) years which shall begin, at noon on the 30th day of September next following the day of the election and shall end at noon of the same date three (3) years thereafter.
+No member of the Regional Assembly shall serve more than three (3) consecutive terms. Voluntary renunciation of or removal from office for any length of time shall not be considered as an interruption in the continuity of his service for the full term for which he was elected.

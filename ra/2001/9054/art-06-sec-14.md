@@ -1,0 +1,3 @@
+# Article VI, Section 14
+SEC. 14. Questioning Cabinet Members and Other Officials. - The Regional Assembly may, in aid of legislation and with the express consent of the Regional Governor, require the presence of the regional cabinet members or their deputies as its rules shall provide, for questioning on matters falling within the scope of their powers and functions.
+The Regional Assembly may require any regional commission, office, or agency of the central government or national government with offices in the autonomous region to explain matters relating to the exercise of its powers and functions.

@@ -1,0 +1,3 @@
+# Article VIII, Section 6
+SEC. 6. Shari'ah Public Assistance Office. - There is hereby created a Shari'ah Public Assistance Office. The Office shall be staffed by a director and two (2) lawyers who are members of the Philippine Shari'ah bar. They may be assisted by such personnel as may be determined by the Regional Assembly. Unless otherwise provided by regional law, the compensation of the director and the Shari'ah lawyers shall be equivalent to the salary grade of a Director III and a trial lawyer of the Public Assistance Office, respectively.
+The Shari'ah Public Assistance Office is hereby established in each of the Shari'ah judicial districts to provide free legal assistance to poor or indigent party litigants.

@@ -1,0 +1,2 @@
+# Article IV, Section 5
+SEC. 5. Representation in Central Government or National Government Departments, Offices. - As far as practicable, the autonomous region shall be represented in the departments, offices, commissions, agencies, and bureaus of the central government or national government that implement and enforce policies, programs and projects of the central government or national government in the region.

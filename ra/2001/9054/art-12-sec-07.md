@@ -1,0 +1,2 @@
+# Article XII, Section 7
+SEC. 7. Preferential Rights of Citizen-Inhabitants of Autonomous Region. - Subject to the exceptions provided in this Organic Act, citizens who are inhabitants of the autonomous region shall have preferential rights over the exploration, utilization, and development of natural resources of the autonomous region. Existing rights over the exploration, utilization, and development of natural resources shall be respected subject to the exceptions specified in this Organic Act.

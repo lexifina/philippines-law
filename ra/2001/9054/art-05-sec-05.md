@@ -1,0 +1,2 @@
+# Article V, Section 5
+SEC. 5. Representatives in Executive Departments and Constitutional Bodies. -At least, one (1) qualified inhabitant of the autonomous region recommended by the Regional Governor consultation with the Regional Assembly and concerned sectors of the autonomous region shall be appointed, as far as practicable, in each of the departments, offices or bureaus and constitutional bodies of the central government or national government that deal with the autonomous region, in primarily confidential, highly technical, or policy-determining positions.

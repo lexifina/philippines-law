@@ -1,0 +1,2 @@
+# Article XII, Section 6
+SEC. 6. Use and Development of Natural Resources Open to Citizens. - The exploration, development, and utilization of natural resources, except those referred to in the first paragraph of Section 5 of this Article, shall be allowed to all citizens and to private enterprises, including corporations, associations, cooperatives, and such other similar collective organizations with at least sixty percent (60%) of their capital investment or capital stocks directly controlled or owned by citizens.

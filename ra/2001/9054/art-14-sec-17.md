@@ -1,0 +1,2 @@
+# Article XIV, Section 17
+SEC. 17. Environmental Changes. - The regional educational subsystem shall endeavor to respond positively and effectively to the climatic changes affecting the environment. It shall monitor and evaluate ecological developments affecting the region and develop appropriate plans to meet ecological situations. To this end, it may establish linkages with appropriate domestic and international institutions.

@@ -1,0 +1,3 @@
+# Article VIII, Section 14
+SEC. 14. Shari'ah Appellate Court Administrator and Clerk of Court. - The Supreme Court shall, upon recommendation of the Presiding Justice of the Shari'ah Appellate Court, appoint the court administrator and clerk of court of the Appellate Court. Such other personnel as may be necessary for the Shari'ah Appellate Court shall be appointed by the Presiding Justice of said court.
+The pertinent provisions of existing law regarding the qualifications, appointments, compensations, functions, duties, and other matters relative to the personnel of the Court of Appeals shall apply to those of the Shari'ah Appellate Court.

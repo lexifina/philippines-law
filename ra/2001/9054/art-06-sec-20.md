@@ -1,0 +1,3 @@
+# Article VI, Section 20
+SEC. 20. Annual Budget and Infrastructure Funds. - The annual budget of the Regional Government shall be enacted by Regional Assembly. Funds for infrastructure in the autonomous region allocated by the central government or national government shall be appropriated through a Regional Assembly Public Works Act.
+Unless approved by the Regional Assembly, no public works funds allocated by the central government or national government for the Regional Government or allocated by the Regional Government from its own revenues may be disbursed, distributed, realigned, or used in any manner.

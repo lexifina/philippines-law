@@ -1,0 +1,2 @@
+# Article XIII, Section 9
+SEC. 9. Regional Police Directors. - The selection, assignment, and appointment of the Provincial and City Directors of the Regional Police Force and the assignment of Moro National Liberation Front integrees shall be done pursuant to Republic Act No. 6975, the Philippine National Police Law and Republic Act No. 8551, the Philippine National Police Reform and Reorganization Act of 1998.

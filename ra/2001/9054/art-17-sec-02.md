@@ -1,0 +1,2 @@
+# Article XVII, Section 2
+SEC. 2. The Regional Assembly shall have the power to initiate proposals for amendment to or revisions of this Organic Act by a vote of three-fourths (3/4) of all its Members or it may call for a Regional Consultative Commission to propose the amendment or revision. In any case, the amendment or revision shall require the approval of the Congress of the Philippines by a vote of two-thirds (2/3) of the Members of the House of Representatives and of the Senate voting separately.

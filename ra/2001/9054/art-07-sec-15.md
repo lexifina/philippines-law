@@ -1,0 +1,2 @@
+# Article VII, Section 15
+SEC. 15. Punishment for Disorderly Behavior. - Upon the recommendation of the proper committee, the Regional Assembly may punish its members for disorderly behavior. With the concurrence of the majority of its members, the Regional Assembly may admonish, reprimand, or censure an erring member. With the concurrence of two-thirds (2/3) of all its members, it may suspend or expel such erring member. The penalty of suspension shall not exceed sixty (60) days.

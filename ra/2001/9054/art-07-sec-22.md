@@ -1,0 +1,2 @@
+# Article VII, Section 22
+SEC. 22. Budget Approval; Automatic Reenactment. -The Regional Governor shall approve the budget of the autonomous region within one (1) month from its passage by the Regional Assembly. If, by the end of a fiscal year, the Regional Assembly shall have failed to pass the regional appropriations bill for the ensuing fiscal year, the Regional Appropriations Act for the preceding fiscal year shall be deemed automatically reenacted and shall remain in force and effect until the regional appropriations bill is passed by the Regional Assembly.

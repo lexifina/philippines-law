@@ -1,0 +1,2 @@
+# Article III, Section 6
+SEC. 6. Filipino and Islamic Values In Educational Policies. - The regional government shall adopt educational policies that shall perpetuate Filipino and Islamic values and ideals and the just aspirations of the Bangsa Moro with due respect to the beliefs, customs, traditions, and religions of the other non-Muslim inhabitants of the region be they Christians, Jews, Buddhists, or of any other religious denomination.

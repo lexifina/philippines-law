@@ -1,0 +1,3 @@
+# Article VIII, Section 11
+SEC. 11. Shari'ah Appellate Court Justices Qualifications and Appointments. - The Justices of the Shari'ah Appellate Court shall possess the same qualifications as those of the Justices of the Court of Appeals and, in addition, shall also be learned in Islamic law and jurisprudence.
+The members of the Shari'ah Appellate Court shall be appointed by the President from a list of at least three (3) nominees prepared by the Judicial and Bar Council. The nominees shall be chosen from a list of recommendees submitted by the Regional Assembly. Such appointments need no confirmation.

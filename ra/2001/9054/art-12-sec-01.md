@@ -1,0 +1,2 @@
+# Article XII, Section 1
+SECTION 1. Regional Economy and Conservation of Patrimony. - Consistent with the Constitution and existing laws, the Regional Assembly may enact laws pertaining to the regional economy and patrimony that are responsive to the needs of the region. The Regional Government may not lower the standards required by the central government or national government for the protection, conservation, and enhancement of the natural resources.

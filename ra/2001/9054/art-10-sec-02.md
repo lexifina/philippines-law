@@ -1,0 +1,3 @@
+# Article X, Section 2
+SEC. 2. The constructive or traditional possession of lands and resources by an indigenous cultural community may also be recognized subject to judicial affirmation, the petition for which shall be instituted within a period often (10) years from the effectivity of this Organic Act. The procedure for judicial affirmation of imperfect titles under existing laws shall, as far as practicable, apply to the judicial affirmation of titles to ancestral lands.
+The foregoing provisions notwithstanding, titles secured under the Torrens System, and rights already vested under the provisions of existing laws shall be respected.

@@ -1,0 +1,3 @@
+# Article IX, Section 6
+SEC. 6. Payment of Taxes. - Corporations, partnerships, or firms directly engaged in business in the autonomous region shall pay their corresponding taxes, fees, and charges in the province or city, where the corporation, partnership, or firm is doing business.
+Corporations, partnerships, or firms whose central, main, or head offices are located outside the autonomous region but which are doing business within its territorial jurisdiction, by farming, developing, or utilizing the land, aquatic, or natural resources therein, shall pay the income taxes corresponding to the income realized from their business operations in the autonomous region to the city, or municipality where their branch offices or business operations or activities are located.

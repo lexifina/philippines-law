@@ -1,0 +1,3 @@
+# Preamble
+Be it enacted by the Senate and House of Representatives of the Philippines in Congress assembled:
+The people of the Autonomous Region in Muslim Mindanao, imploring the aid of Almighty God, in order to develop a just and humane society and establish a Regional Autonomous Government that is truly reflective of their ideals and aspirations within the framework of the Constitution and national sovereignty, as well as the territorial integrity of the Republic of the Philippines, and to secure to themselves and their posterity the blessings of autonomy, democracy, peace, justice and equality, do ordain and promulgate this Organic Act through the Congress of the Philippines.

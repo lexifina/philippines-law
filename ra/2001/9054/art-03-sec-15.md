@@ -1,0 +1,2 @@
+# Article III, Section 15
+SEC. 15. Fundamental Rights and Duties of People. - The fundamental rights and duties of the people in the autonomous region are those defined in the Constitution and this Organic Act, the Geneva Convention, the United Nations Charter, the United Nations Declaration on the Rights of Indigenous Communities, the International Declaration on Human Rights, as well as those prescribed in all the laws, practices, and principles binding upon members of the community of nations.

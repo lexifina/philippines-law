@@ -1,0 +1,2 @@
+# Article VIII, Section 5
+SEC. 5. Shari'ah Courts. - The Regional Assembly of the autonomous region shall provide for the establishment of Shari'ah courts. Shari'ah courts existing as of the date of the approval of this Organic Act shall continue to discharge their duties. The judges, thereof, may, however, be reshuffled upon recommendation of the Deputy Court Administrator of the autonomous region.

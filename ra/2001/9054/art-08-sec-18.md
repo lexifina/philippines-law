@@ -1,0 +1,2 @@
+# Article VIII, Section 18
+SEC. 18. Shari'ah Courts. - The Shari'ah district courts and the Shari'ah circuit courts created under existing laws shall continue to function as provided therein. The judges of the Shari'ah courts shall have the same qualifications as the judges of the regional trial courts, the metropolitan trial courts or the municipal trial courts, as the case may be. In addition, they must be learned in Islamic law and jurisprudence.

@@ -1,0 +1,2 @@
+# Article XIV, Section 27
+SEC. 27. Bureau of Cultural Heritage. - The Regional Assembly may, by law, create a bureau on cultural heritage. The Bureau shall plan, initiate, implement, and monitor cultural programs, projects, and activities that preserve and enhance the positive elements of the indigenous culture of the inhabitants of the autonomous region. It shall coordinate with other concerned agencies engaged in similar and related activities.

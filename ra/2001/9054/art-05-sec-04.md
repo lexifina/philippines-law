@@ -1,0 +1,5 @@
+# Article V, Section 4
+SEC. 4. Representation of Autonomous Region in General in the Central Government or National Government. -Representation of the inhabitants of the autonomous region in the central government or national government may be done by appointment or election.
+Appointment of inhabitants of the autonomous region to positions in the central government or national government shall be subject to central government or national government standards and guidelines. Such appointment shall be made only upon recommendation by the Regional Governor after consultation with the Regional Assembly and the concerned sectors of the autonomous region.
+Right of representation shall not be construed in such a way that applicants from the autonomous region, especially Muslims and cultural communities, for lower positions in the above organs of the government cannot be appointed anymore thereto.
+Election of legislators to represent the autonomous region in the Congress of the Republic shall be done pursuant to the rules of the Commission on Elections.

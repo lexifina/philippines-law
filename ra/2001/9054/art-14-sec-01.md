@@ -1,0 +1,4 @@
+# Article XIV, Section 1
+SECTION 1. Quality Education, A Top Priority. - The Regional Government shall establish, maintain, and support as a top priority a complete and integrated system of quality education and adopt an educational framework that is meaningful, relevant, and responsive to the needs, ideals, and aspirations of the people in the region.
+The schools, colleges, and universities existing in the autonomous region as of the date of the approval of this Organic Act and such other schools and institutions that may be established in the region shall be deemed integral components of the educational system of the Regional Government.
+The educational system of the Regional Government shall be deemed a subsystem of the national educational system. The regional educational subsystem shall enjoy fiscal autonomy and academic freedom.

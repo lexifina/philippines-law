@@ -1,0 +1,4 @@
+# Article XVIII, Section 12
+SEC. 12. Sectoral Representatives. - The sectoral representatives mentioned in Section 3, Article VI of this Organic Act, shall be chosen by the sectoral groups concerned at sectoral conventions called for the purpose by the Commission on Elections. The sectoral conventions shall be held within three (3) months after the date of the holding of the simultaneous plebiscites mandated by this Organic Act.
+The Commission on Elections (COMELEC) shall formulate the rules and regulations to ensure equitable sectoral representations in the Regional Assembly. It shall identify and accredit the sectoral organizations, which shall be entitled to sectoral representation in the Regional Assembly.
+The Regional Assembly shall enact a law for the election of marginalized and under-represented sectors, following the principle of proportional representation, within its first term following the approval of this Organic Act.

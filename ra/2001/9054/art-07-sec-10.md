@@ -1,0 +1,2 @@
+# Article VII, Section 10
+SEC. 10. Regional Governor Housing and Travel Allowances. - The Regional Governor shall be provided with a reasonable housing allowance by the Regional Assembly. When the Regional Governor travels outside the autonomous region, he shall be provided with reasonable travel and accommodation allowances at rates not less than what is granted to the members of the cabinet of the central government or national government.

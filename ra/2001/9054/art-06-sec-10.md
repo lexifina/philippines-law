@@ -1,0 +1,3 @@
+# Article VI, Section 10
+SEC. 10. Disclosure of Financial or Business Interests. -All members of the Regional Assembly shall, upon their assumption of office, make a full disclosure of their financial and business interests, including those of their spouses and unmarried children under eighteen (18) years of age living in their households. They shall notify the assembly of any potential conflict of interest that may arise from the filing of measures of which they are authors upon the filing thereof.
+Any member found guilty of non-disclosure as required under this Section may be expelled by a two-thirds (2/3) vote of all the members of the Regional Assembly, without prejudice to his or her other liabilities under pertinent legislation.

@@ -1,0 +1,2 @@
+# Article IX, Section 12
+SEC. 12. Donations or Grants; Tax Deductible. - The Regional Government may accept donations or grants for the development and welfare of the people in the autonomous region. Such donations or grants that are used exclusively to finance projects for education, health, youth and culture, and economic development, may be deducted in full from the taxable income of the donor or grantor.

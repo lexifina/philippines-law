@@ -1,0 +1,2 @@
+# Article XII, Section 27
+SEC. 27. Cottage Industries. - The Regional Government shall promote and protect cottage industries by providing assistance such as marketing opportunities, financial support, tax incentives, appropriate and alternative technology and technical training to produce semi-finished and finished products. Deserving small and medium-scale cottage industries may be provided priority assistance.

@@ -1,0 +1,2 @@
+# Article VII, Section 3
+SEC. 3. Qualifications of Regional Governor and Regional Vice Governor. - No person may be elected Regional Governor or Regional Vice Governor of the autonomous region unless he or she is a natural-born citizen of the Philippines, a registered voter of the autonomous region, able to read and write, at least, thirty-five (35) years of age on the day of the election, and a resident of the autonomous region for, at least, one (1) year immediately preceding the election.

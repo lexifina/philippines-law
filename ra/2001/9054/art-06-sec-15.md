@@ -1,0 +1,3 @@
+# Article VI, Section 15
+SEC. 15. Regular and Special Sessions. - Except as provided by its rules, the Regional Assembly shall meet in open session. Regular sessions shall commence on the 4th Monday of October and shall continue to be in session for such number of days as may be determined by the assembly until thirty (30) days before the opening of its next regular session exclusive of Saturdays, Sundays, and legal holidays.
+The Regional Assembly may meet in special sessions at the request of one-third (1/3) of all its Members or by call of the Regional Governor. The special session shall have a specific agenda.

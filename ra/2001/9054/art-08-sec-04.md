@@ -1,0 +1,2 @@
+# Article VIII, Section 4
+SEC. 4. Deputy Court Administrator. - The Office of the Deputy Court Administrator for the autonomous region is hereby created. The Deputy Court Administrator for the autonomous region shall be appointed by the Chief Justice of the Supreme Court from among three recommendees submitted by the Regional Governor upon previous confirmation by the Regional Assembly and after consultation with the concerned sectors of the autonomous region.

@@ -1,0 +1,2 @@
+# Article VI, Section 16
+SEC. 16. Passage of Bills. - No bill shall become a law of regional application unless it has passed three (3) readings on separate days and printed copies thereof in its final form have been distributed to its members three (3) days before its passage, except when the Regional Governor certifies to the necessity of its immediate enactment to meet a public calamity or emergency.

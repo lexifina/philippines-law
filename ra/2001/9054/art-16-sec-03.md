@@ -1,0 +1,2 @@
+# Article XVI, Section 3
+SEC. 3. Oath of Office. -All public officers and employees, as well as members of the Regional Police Force and the military establishment, shall be required to take an oath of allegiance to the Republic of the Philippines, to support and defend the Constitution and this Organic Act, renounce the use of violence, and commit themselves to democratic means in the pursuit of their ideals and aspirations.
