@@ -1,6 +1,6 @@
 # The Family Code of the Philippines (Executive Order No. 209)
 
-Family Code Â· 1 version, from 1988-08-03 (latest in force: 1988-08-03) Â· <https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/95173>
+Family Code Â· 2 versions, from 1988-08-03 (latest in force: 1998-03-15) Â· <https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/95173>
 
 | Provision | File |
 | --- | --- |
