@@ -1,0 +1,4 @@
+# Article VI, Section 5
+SEC. 5. The Cordillera Governor and the Cordillera Deputy Governor shall be elected by direct vote of the people of the Autonomous Region for a term of three (3) years which shall begin at noon on the thirty-first day of March next following the day of election and shall end at noon of the same date three (3) years thereafter.
+No Cordillera Governor or Cordillera Deputy Governor shall serve for more than three (3) consecutive terms. Voluntary renunciation of, or removal from, office for any length of time shall not be considered as an interruption in the continuity of the service for the full term for which he was elected.
+Unless otherwise provided by national law, the regular election for the Cordillera Governor and Cordillera Deputy Governor shall be held on the second Monday of February.

@@ -1,0 +1,2 @@
+# Article III, Section 2
+SEC. 2. The Regional Government shall exercise powers and functions necessary for the proper governance and development of all provinces, cities, municipalities, and barangay or ili within the Autonomous Region consistent with the declared constitutional policy on regional and local autonomy and decentralization: Provided, That nothing in this Act shall be construed as to authorize the diminution of the powers and functions already enjoyed by local government units.

@@ -1,0 +1,4 @@
+# Article V, Section 10
+SEC. 10. (A) A majority of all the Members of the Cordillera Assembly shall constitute a quorum to do business, but a smaller number may adjourn from day to day and may compel the attendance of absent Members in such manner, and under such penalties as the Cordillera Assembly may provide.
+(B) The Cordillera Assembly may determine the rules of its proceedings, punish its Members for disorderly behavior, and, with the concurrence of two-thirds (2/3) of all its Members, suspend or expel a Member: Provided, That the period of suspension shall not exceed sixty (60) days.
+(C) The Cordillera Assembly shall keep a Journal of its proceedings, and from time to time publish the same, and the yeas and nays on any question shall, at the request of one-fifth (1/5) of the Members present, be entered in the Journal.

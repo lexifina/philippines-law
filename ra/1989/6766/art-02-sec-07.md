@@ -1,0 +1,2 @@
+# Article II, Section 7
+SEC. 7. The people of the Cordilleras have the right, especially through their voluntary organizations and movements, to participate and be equitably represented at appropriate levels of social, economic and political decision-making and in the formulation and implementation of local, regional and national priorities, plans, programs and projects, and to monitor their implementation.

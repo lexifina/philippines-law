@@ -1,0 +1,2 @@
+# Article XI, Section 5
+SEC. 5. Subject to the Constitution and national law, the Cordillera Assembly shall pass, within a period of ten (10) years from its organization, laws relating to customary tenure of land and communal property including the rights and usage's connected thereto. Such legislation on ancestral domain and the lands therein shall embody the customs of the indigenous community and prescribe the extent and the manner in which dispositions of lands may be made.

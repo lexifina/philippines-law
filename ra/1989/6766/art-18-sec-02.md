@@ -1,0 +1,2 @@
+# Article XVIII, Section 2
+SEC. 2. The Cordillera Assembly shall, by law, create a Regional Police Force as an integral part of the Philippine National Police under the administration and control of the National Police Commission. It shall be headed by a police commissioner with two (2) deputies, who shall all be inhabitants of the Autonomous Region, to be appointed by the President of the Philippines upon recommendation of the Cordillera Governor.

@@ -1,0 +1,2 @@
+# Article VIII, Section 5
+SEC. 5. The term of office of the elective local officials except that of the barangay or ili officials which shall be determined by regional law, including customary law, shall be three (3) years. No such official shall serve for more than three (3) consecutive terms. Voluntary renunciation of the office for any length of time shall not be considered as an interruption in the continuity of his service for the full term for which he was elected.

@@ -1,0 +1,3 @@
+# Article VI, Section 6
+SEC. 6. The Cordillera Governor and the Cordillera Deputy Governor on assuming office shall take the following oath or affirmation:
+"I do solemnly swear (or affirm) that I will faithfully and conscientiously fulfill my duties as Cordillera Governor (or Cordillera Deputy Governor) of the Cordillera Autonomous Region, presence and defend the Constitution of the Republic of the Philippines and this Organic Act, execute its laws, do justice to all and consecrate myself to the service of the Cordilleras. So help me God." (In case of affirmation, the last sentence will be omitted.)

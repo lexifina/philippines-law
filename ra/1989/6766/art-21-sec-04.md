@@ -1,0 +1,2 @@
+# Article XXI, Section 4
+SEC. 4. Until otherwise decided by regional law, the provisional seat of the Cordillera Autonomous Government shall be at the City of Baguio: Provided, That the Cordillera Assembly shall hold its sessions at the Baguio Convention Center: Provided, further, That the Cordillera Governor and other executive officials shall, in coordination with the National Government hold office in any available national executive buildings within the City of Baguio.

@@ -1,0 +1,3 @@
+# Article V, Section 17
+SEC. 17. (A) There shall be a people's hour at least once a month or as often as the rules of the Cordillera Assembly may provide, which shall be included in the Order of Business, during which any member of the Cabinet may, upon his own initiative, with the consent of the Cordillera Governor, or upon the request of the Cordillera Assembly, appear and answer questions and interpellations by Members of the Assembly on any matter pertaining to his department.
+(B) The Cordillera Assembly or any of its committees may conduct inquiries in aid of legislation in accordance with its duly published rules of procedure. The rights of persons appearing in or affected by such inquiries shall be respected.

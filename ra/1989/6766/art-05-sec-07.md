@@ -1,0 +1,2 @@
+# Article V, Section 7
+SEC. 7. No person shall be a Member of the Cordillera Assembly unless she is a natural-born citizen of the Philippines, at least twenty-one (21) years of age on the day of the election, able to read and write, a registered voter in the political subdivision in which he shall be elected, and an actual resident thereof for a period of not less than one (1) year and of the Cordilleras for at least five (5) years immediately preceding the day of the election.

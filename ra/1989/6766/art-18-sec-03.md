@@ -1,0 +1,2 @@
+# Article XVIII, Section 3
+SEC. 3. The regional police shall be under the supervision of the Cordillera Governor: Provided, That city or municipal mayors, who are hereby constituted as ex officio representatives of the National Police Commission, shall have operational control and supervision of the police force within their constituent units in accordance with law and appropriate rules and regulations.

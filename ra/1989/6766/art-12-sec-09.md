@@ -1,0 +1,2 @@
+# Article XII, Section 9
+SEC. 9. The Regional Government shall actively and immediately pursue reforestation measures to ensure that at least fifty percent (50%) of the land surface of the Autonomous Region shall be covered with trees, giving priority to land strips along the edges of rivers and streams and shorelines of lakes. The Regional Government shall adopt measures for the development of lands eighteen percent (18%) in slope or over by providing infrastructure, financial and technical support to upland communities especially the tribal peoples.

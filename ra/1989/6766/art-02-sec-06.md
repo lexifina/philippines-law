@@ -1,0 +1,2 @@
+# Article II, Section 6
+SEC. 6. The common good requires equal access to resources, employment, and services by all ethnic, social and economic sectors and the adoption of measures for the democratic sharing of wealth, power and opportunities without distinctions based on ethnic origin, sex, language, political conviction, economic or social status or religious belief. The Regional Government shall adopt policies necessary to minimize the disparities between rich and poor, rural and urban areas and among territorial subdivisions.

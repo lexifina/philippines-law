@@ -1,0 +1,3 @@
+# Article XI, Section 3
+SEC. 3. The constructive or traditional possession of lands and resources by an indigenous cultural community may also be recognized subject to confirmation by a competent tribunal, the petition for which shall be instituted within a period of ten (10) years from the effectivity of this Act. The procedure for such confirmation of imperfect titles under existing laws shall, as far as practicable, apply to the confirmation of titles to ancestral lands.
+The foregoing provisions notwithstanding, titles secured under the Torrens system, and rights already vested under the provisions of existing laws shall be respected.

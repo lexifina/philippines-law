@@ -1,0 +1,2 @@
+# Article VI, Section 11
+SEC. 11. In case of temporary incapacity of the Cordillera Governor to perform his duties on account of physical or legal causes, or when he is on official leave of absence or on travel outside the territorial jurisdiction of the Republic of the Philippines, the Cordillera Deputy Governor, or if there be none, or in case of his temporary incapacity or refusal to assume office, the Speaker of the Cordillera Assembly, shall exercise the powers, duties and functions of the Cordillera Governor.

@@ -1,0 +1,3 @@
+# Article XIII, Section 3
+SEC. 3. All corporations, partnerships, and other business entities directly engaged in business in the Autonomous Region shall pay through the Regional Government that portion of their annual income tax corresponding to the net income generated from business done in the area of autonomy.
+All corporations, partnerships or business entities directly engaged in business in the Autonomous Region shall pay their corresponding taxes, fees and charges in the province, city, or municipality where the establishment is doing business regardless of the location of their principal or main offices.

@@ -1,0 +1,2 @@
+# Article II, Section 18
+SEC. 18. The Regional Government shall, consistent with the Constitution and national laws and policies, provide incentives to investors, corporations and businesses but shall adopt measures to prevent the exploitation of natural and human resources and to ensure that such activities contribute to the development of the region and the democratic sharing of wealth and income among the inhabitants and local government units.

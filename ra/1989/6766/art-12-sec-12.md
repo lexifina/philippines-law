@@ -1,0 +1,2 @@
+# Article XII, Section 12
+SEC. 12. The Regional Government shall, in coordination with the National Government, plan, construct and maintain a system of roads interconnecting the various areas of the region to other regions adjacent to the Cordilleras and shall establish a region wide telecommunications system to enable all municipalities within the region to be equipped with telephone, telegraph or radio facilities.

@@ -1,0 +1,3 @@
+# Article XII, Section 10
+SEC. 10. There is hereby created a Regional Planning and Development Board which shall be composed of the Cordillera Governor as ex officio Chairman, all the provincial governors and city mayors or their representatives, two (2) Members of the Cordillera Assembly to be designated by the Speaker, and such other members to represent the private sector as may be prescribed by the Assembly.
+The Board shall serve as the planning, monitoring and coordinating agency for the Autonomous Region. It shall identify, evaluate, recommend and submit the annual work programs and comprehensive development plans to the Cordillera Governor for proper implementation.

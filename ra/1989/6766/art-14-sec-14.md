@@ -1,0 +1,2 @@
+# Article XIV, Section 14
+SEC. 14. The Regional Government shall recognize cooperatives as tools for economic development, social justice and people empowerment. Accordingly, it shall provide regional tax exemption and shall extend the necessary support services to cooperatives: Provided, however, That the said cooperatives shall allocate at least ten percent (10%) of their net income for community development projects.

@@ -1,0 +1,2 @@
+# Article V, Section 2
+SEC. 2. Provisions of existing laws to the contrary notwithstanding, the Cordillera Assembly may create, divide, merge, abolish or substantially alter boundaries of any province, city, municipality or barangay or ili subject to approval by a majority of the votes cast in a plebiscite in the political units directly affected. It may also change the names of such local government units, public places and institutions.

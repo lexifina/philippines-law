@@ -1,0 +1,2 @@
+# Article VI, Section 4
+SEC. 4. There shall be a Cordillera Deputy Governor who shall have the same qualifications and term of office and be elected with and in the same manner as the Cordillera Governor. He may be removed from office in the same manner as the Cordillera Governor. The Cordillera Deputy Governor may be appointed as a member of the Regional Cabinet. Such appointment requires no confirmation.

@@ -1,0 +1,2 @@
+# Article V, Section 9
+SEC. 9. The Cordillera Assembly shall convene once every year on the fourth Monday of April for its regular session, unless a different date is fixed by national law, and shall continue to be in session for such number of days as it may determine until thirty (30) days before the opening of its next regular session, exclusive of Saturdays, Sundays and legal holidays. However, it may be called to a special session at any time by the Cordillera Governor.

@@ -1,0 +1,2 @@
+# Article XIV, Section 8
+SEC. 8. The Regional Government shall adopt measures against monopolies in public utilities, development, trading and similar concerns. It may, in the interest of regional welfare and security, establish and operate pioneering public utilities. Upon payment of just compensation, it may transfer the ownership of such utilities to cooperatives or other collective organizations.

@@ -1,0 +1,2 @@
+# Article III, Section 1
+SEC. 1. The Cordillera Autonomous Region is a territorial and political subdivision administered by the Cordillera Government consisting of the Regional Government and local government units, under the general supervision of the President, and is hereby constituted as a municipal corporation vested with all the powers inherent in its character as such and those expressly granted to it by this Organic Act.

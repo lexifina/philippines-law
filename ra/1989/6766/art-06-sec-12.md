@@ -1,0 +1,2 @@
+# Article VI, Section 12
+SEC. 12. Whenever there is a permanent vacancy in the office of the Cordillera Deputy Governor occurring at least one (1) year before the expiration of his term of office, the Cordillera Assembly shall call a special election to fill the vacancy in the manner prescribed by regional law: Provided, That the Cordillera Deputy Governor elected shall serve only for the unexpired term.

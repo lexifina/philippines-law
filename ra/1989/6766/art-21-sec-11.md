@@ -1,0 +1,2 @@
+# Article XXI, Section 11
+SEC. 11. The Presidential Agrarian Reform Council (PARC) may suspend the implementation of the Comprehensive Agrarian Reform Law (CARL) with respect to ancestral lands in the Cordilleras for the purpose of identifying and delineating such lands: Provided, That in the Cordillera Autonomous Region, the Cordillera Assembly may enact its own law on ancestral domain subject to the provisions of the Constitution and the principles enunciated in this Act and other national laws.

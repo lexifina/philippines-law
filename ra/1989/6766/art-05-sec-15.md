@@ -1,0 +1,3 @@
+# Article V, Section 15
+SEC. 15. All Members of the Cordillera Assembly shall, upon their assumption of office, make a full disclosure of their financial and business interests, including those of their spouses and unmarried children under eighteen (18) years of age living in their households. They shall notify the Assembly of any potential conflict of interest that may arise from the filing of measures of which they are authors.
+Any Member found guilty of non-disclosure as required under this section may be expelled by a two-thirds (2/3) vote of all the Members of the Cordillera Assembly, without prejudice to his other liabilities under pertinent legislation.

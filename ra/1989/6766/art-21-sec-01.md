@@ -1,0 +1,2 @@
+# Article XXI, Section 1
+SEC. 1. The first regular election for the Cordillera Governor, the Cordillera Deputy Governor and the Members of the Cordillera Assembly shall be held on the second Monday of February, 1990. Their terms of office shall begin at noon on the thirty-first day of March next following their election and shall end at noon of the same date three (3) years thereafter. The expenses for the conduct of the election shall be charged against the Contingent Fund; any deficiency shall be taken from the savings of the National Government.

@@ -1,0 +1,2 @@
+# Article XII, Section 7
+SEC. 7. The exploration, development and utilization of natural resources, except those enumerated in the first paragraph of Section 4 hereof, shall be allowed to all Filipinos and to private enterprises, including corporations, associations, cooperatives and such other similar collective organizations with at least sixty percent (60%) of their capital investment or capital stocks directly controlled or owned by Filipinos who are preferably residents of the region.

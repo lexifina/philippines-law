@@ -1,0 +1,4 @@
+# Article V, Section 20
+SEC. 20. (A) No money shall be paid out of the Regional Treasury except in pursuance of an appropriation made by regional law.
+(B) No public money or property shall be appropriated, applied, paid or used directly or indirectly for the use, benefit or support of any sect, church, denomination, sectarian institution, or system of religion or for the use, benefit or support of any priest, preacher, minister, imam or other religious teacher or dignitary as such, except when such priest, preacher, minister, imam or dignitary is assigned to the regional police or government orphanage and rehabilitation centers or similar institutions.
+(C) All money collected on any regional tax levied for a special purpose shall be treated as a special fund and paid out for such purpose only. If the purpose for which a special fund was created has been fulfilled or abandoned, the balance, if any, shall be transferred to the general fund of the Regional Government.
