@@ -1,0 +1,2 @@
+# Artikulo XIV, Seksyon 11
+SEKSYON 11. Maaaring magtadhana ang Kongreso para sa mga insentibo, kasama ang mga kabawasan sa buwis, upang maganyak ang paglahok na pribado sa mga programa ng batayan at gamiting pananaliksik na siyentipiko. Dapat magkaloob ng mga scholarship, kaloob-na-tulong, o iba pang mga anyo ng mga insentibo sa mga karapatdapat na estudyante sa agham, mga mananaliksik, mga scientist, mga imbentor, mga technologist, at mga mamamayang may natatanging likas na talino.

@@ -1,0 +1,2 @@
+# Artikulo IX-C, Seksyon 8
+SEKSYON 8. Ang mga partido, o organisasyon, o koalisyong pampulitika na nakarehistro sa ilalim ng party-list system ay hindi dapat magkaroon ng kinatawan sa mga lupon ng pagrerehistro ng mga botante, sa mga lupon nga mga inspektor sa halalan, sa mga lupon ng mga tagabilang, o iba pang katulad na mga kalupunan. Gayon man, sila ay dapat bigyan ng karapatang humirang ng mga bantay-halalan alinsunod sa batas.

@@ -1,0 +1,2 @@
+# Artikulo XIII, Seksyon 11
+SEKSYON 11. Dapat magsagawa ang Estado ng pinag-isa at komprehensibong lapit sa pagpapaunlad ng kalusugan na magbibigay ng mga pangunahing pangangailangan, mga lingkurang pangkalusugan at iba pang mga lingkurang panlipunan na makakayanan ng lahat ng mga mamamayan. Dapat magkaroon ng priority para sa mga pangangailangan ng mahihirap na maysakit, matatanda, may kapansanan, mga babae, at mga bata. Dapat sikapin ng Estado na makapagkaloob ng libreng panggagamot sa mga pulubi.

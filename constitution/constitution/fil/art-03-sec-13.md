@@ -1,0 +1,2 @@
+# Artikulo III, Seksyon 13
+SEKSYON 13. Ang lahat ng mga tao, maliban sa mga nahahabla sa mga paglabag na pinarurusahan ng reclusion perpetua kapag matibay ang ebidensya ng pagkakasala, bago mahatulan, ay dapat mapyansahan ng sapat ng pyador, o maaaring palayain sa bisa ng panagot ayon sa maaaring itadhana ng batas. Hindi dapat bawalan ang karapatan sa pyansa kahit na suspendido ang pribilehiyo ng writ of habeas corpus. Hindi dapat kailanganin ang malabis na pyansa.

@@ -1,0 +1,2 @@
+# Artikulo VII, Seksyon 6
+SEKSYON 6. Ang Pangulo ay dapat magkaroon ng isang tirahang opisyal. Ang mga sahod ng Pangulo at Pangalawang Pangulo ay dapat itakda ng batas at hindi dapat bawasan sa panahon ng kanilang panunungkulan. Hindi dapat magkabisa ang ano mang dagdag sa naturang sahod hanggang sa pagkatapos ng taning ng nanunungkulan na sa panahon ng kanyang panunungkulan pinagtibay ang gayong dagdag. Hindi sila dapat tumanggap sa panahon ng kanilang panunungkulan ng ano mang iba pang sweldo mula sa Pamahalaan o sa ano mang iba pang mapagkukunan.

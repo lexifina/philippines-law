@@ -1,0 +1,2 @@
+# Artikulo XI, Seksyon 12
+SEKSYON 12. Ang Ombudsman at ang kanyang Deputy, bilang mga tagapagsanggalang ng taong-bayan, ay dapat kumilos nang daglian sa mga sumbong na iniharap sa ano mang anyo o paraan, laban sa mga pinuno o kawaning pambayan ng pamahalaan, o ng ano mang bahagi, sangay o kasangkapan niyon, kasama ang mga korporasyong ari o kontrolado ng pamahalaan, at sa mga angkop na kaso ay dapat ipabatid sa mga maysumbong ang isinagawang aksyon at ang mga resulta niyon.

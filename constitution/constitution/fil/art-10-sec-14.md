@@ -1,0 +1,2 @@
+# Artikulo X, Seksyon 14
+SEKSYON 14. Dapat maglaan ang Pangulo ng mga panrehiyong sanggunian sa pagpapaunlad o iba pang katulad ng mga kalupunan ng binubuo ng lokal na mga pinuno ng pamahalaan, mga panrehiyong puno ng mga kagawaran at iba pang mga tanggapan ng pamahalaan, at ng mga kinatawan mula sa mga organisasyong di pampamahalaan sa loob ng mga reiyon para sa mga layuning desentralisasyon ng pangangasiwa upang mapatatag ang autonomy ng mga unit doon at upang mapabilis ang pagsulong at pag-unlad na pangkabuhayan at panlipunan ng mga unit sa rehiyon.

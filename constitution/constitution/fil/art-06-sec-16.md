@@ -1,0 +1,8 @@
+# Artikulo VI, Seksyon 16
+SEKSYON 16. (1) Ang Senado ay dapat maghalal ng Pangulo nito at ang Kapulungan ng mga Kinatawan ng Speaker nito, sa pamamagitan ng mayoryang bto ng lahat ng kauukulang Kagawad nito.
+Ang bawat Kapulungan ay dapat pumili ng iba pang mga pinuno na sa palagay nito ay maaaring kinakailangan.
+(2) Ang mayorya ng bawat Kapulungan ay dapat bumuo ng quorum upang makatupad ng gawain, ngunit ang lalong maliit na bilang ay maaaring magtindig ng pulong sa magha-maghapon at maaaring sapilitiang padaluhin ang mga Kagawad na hindi dumadalo sa ano mang paraan, at sa ilalim ng mga parusa, na maaaring itadhana ng Kapulungan iyon.
+(3) Ang bawat Kapulungan ay maaaring magtakda ng mga alituntunin ng mga gawain nito, magparusa sa mga Kagawad nito dahil sa maligalig na kaasalan, at sa pagsang-ayon ng dalawang-katlo ng lahat mga Kagawad nito, ay magsuspindi o magtiwalag ng isang Kagawad. Ang parusang suspensyon kapag ipinataw, ay hindi dapat humigit sa animnapung araw.
+(4) Ang bawat Kapulungan ay dapat mag-ingat ng isang Journal ng mga gawain nito, at sa pana-panahon ay maglathala niyon, maliban sa mga bahagi na sa pasya nito ay maaaring may kinalaman sa pambansang kapanatagan; at ang mga "Oo" at mga "Hindi" sa ano mang suliranin ay dapat itala sa Journal, sa kahiligan ng isang-kalima ng mga Kagawad na dumalo.
+Ang bawat Kapulungan ay dapat mag-ingat ng isang Record ng mga gawain nito.
+(5) Ang alin man sa dalawang Kapulungan sa panahon ng mga pagpupulong ng Kongreso ay hindi dapat magtindig ng pulong nang mahigit sa tatlong araw, o lumipat sa alin mang pook na iba sa sadyang pulungan ng dalawang Kapulungan, nang di kasang-ayon ang isa't isa.

@@ -1,0 +1,2 @@
+# Artikulo X, Seksyon 5
+SEKSYON 5. Dapat magkaroon ang bawat unit ng pamahalaang lokal ng kapangyarihang lumikha ng mga sariling mapagkukunan nito ng kita at magpataw ng mga buwis, butaw at singilin, sa ilalim ng mga panuntunan at katakdaang maaaring itadhana ng Kongreso, naaalinsunod sa saligang patakaran ng awtonomiyang lokal. Ang gayong mga buwis, butaw, at singilin ay dapat mapunta sa mga pamahalaang lokal lamang.

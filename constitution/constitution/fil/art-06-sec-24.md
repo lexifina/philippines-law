@@ -1,0 +1,2 @@
+# Artikulo VI, Seksyon 24
+SEKSYON 24. Ang lahat ng mga panukalang-batas sa laang-gugulin, rentas o taripa, mga panukalang-batas na nagpapahintulot ng pagdaragdag ng utang na pambayan, mga panukalang-batas na may bisang lokal, at mga panukalang- batas na pansarili ay dapat magmula sa Kapulungan ng mga Kinatawan lamang, ngunit ang Senado ay maaaring magpanukala o sumang-ayon sa pamamagitan ng mga susog.

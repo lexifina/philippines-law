@@ -1,0 +1,4 @@
+# Artikulo XII, Seksyon 10
+SEKSYON 10. Sa tagubilin ng sangay sa ekonomiya at pagpaplano, dapat ilaan ng Kongreso sa mga mamamayan ng Pilipinas o sa mga korporasyon o mga asosasyon na ang animnapung porsyento man lamang ng puhunan ay ari ng gayong mga mamamayan, o ang maas mataas na porsyento na maaaring itakda ng Kongreso, ang ilang mga larangan ng pamumuhunan kailan man at ganinto ang iniaatas ng pambansang kapakanan. Dapat magsabatas ang Kongreso ng mga hakbanging magpapasigla sa pagbubuo at pagpapalakad ng mga negosyo na ang puhunan ay aring ganap ng mga Pilipino.
+Sa pagkakaloob ng mga karapatan, mga pribilehiyo at mga concession na sumasaklaw sa pambansang ekonomiya at patrimonyo, dapat unahin ng Estado ang mga kwalipikadong Pilipino.
+Dapat regulahin at gamitin ng Estado ang awtoridad nito sa mga puhunang dayuhan na saklaw ng pambansang hurisdiksyon nito at nang naaalinsunod sa mga pambansang tunguhin at mga pangunahing layunin nito.

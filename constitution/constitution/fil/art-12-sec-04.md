@@ -1,0 +1,2 @@
+# Artikulo XII, Seksyon 4
+SEKSYON 4. Dapat magtakda ang Kongreso, sa pamamagitan ng batas sa lalong madaling panahon ng mga tiyak na saklaw ng mga lupaing kagubatan at mga pambansang parke, na malinaw na magtatakda ng kanilang mga hanggahan sa lupa. Pagkatapos noon, ang gayong mga lupaing kagubatan at mga pambansang parke ay dapat ikonserba at hindi maaaring dagdagan ni bawasan, maliban sa pamamagitan ng batas. Dapat magtakda ang Kongreso, para sa panahong maaaring ipasya nito, ng mga batas na magbabawal pagtotroso sa mga nanganganib na kagubatan at mga sakop ng watershed.

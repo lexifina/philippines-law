@@ -1,0 +1,3 @@
+# Artikulo XVII, Seksyon 4
+SEKSYON 4. Ang ano mang susog o pagbabago sa Konstitusyong ito sa ilalim ng Seksyon 1 nito ay dapat na balido kapag naratipikahan ng nakakaraming boto sa isang plebisito na dapat ganapin nang hindi alaga sa animnapung araw at hindi lalampas ang siyamnapung araw pagkapagpatibay ng gayong susog o pagbabago.
+Ang ano mang susog sa ilalim ng Seksyon 2 nito ay dapat na balido kapag naratipikahan sa bisa ng nakararaming botosa isang plebisito na dapat ganapin nang hindi aaga sa animnapung araw at hindi lalampas ang siyamnapung araw pagkatapos ng sertipikasyon sa kasapatan ng petisyon ng Komisyon ng Halalan.

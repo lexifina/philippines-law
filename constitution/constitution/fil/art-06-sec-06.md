@@ -1,0 +1,2 @@
+# Artikulo VI, Seksyon 6
+SEKSYON 6. Hindi dapat maging Kagawad ng Kapulungan ng mga Kinatawan ang sino mang tao matangi kung siya ay katutubong ipinanganak na mamamayan ng Pilipinas at, sa mga araw ng halalan, ay dalawampu't limang taong gulang man lamang, nakababasa at nakasusulat, at, maliban sa mga kinatawan ng party-list, rehistradong botante sa purok na paghahalalan sa kanya, at nakapanirahan doon sa loob ng panahong di kukulangin sa isang taon kagyat bago sumapit ang araw ng halalan.

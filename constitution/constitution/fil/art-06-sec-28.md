@@ -1,0 +1,5 @@
+# Artikulo VI, Seksyon 28
+SEKSYON 28. (1) Dapat maging pantay-pantay at makatarungan ang tuntunin sa pagbubuwis. Dapat bumalangkas ang Kongreso ng isang paunlad na sistema ng pagbubuwis.
+(2) Ang Kongreso, sa pamamagitan ng batas, ay maaaring magpahintulot sa Pangulo ng magtakda sa loob ng mga tiyak na hangganan, at sa ilalim ng mga katakdaan at paghihigpit ng maaaring ipataw nito, ng singil ng taripa, mga quota sa import at export, mga bayad sa tonnage at mga pagdaong, at iba pangmga bayarin o singilin, sa loob ng balangkas ng programa ng Pamahalaan ukol sa pambansang pagpapaunlad.
+(3) Dapat malibre sa pagbabayad ng buwis ang mga institusyong pangkawanggawa, mga simbahan, at mga rektorya o mga kumbento na kaugnay nito, mga mosque, di-pangnegosyong mga sementeryo, at lahat ng mga lupain, mga gusali, at mga iba pang aktwal, tuwiran, at tanging gamit sa mga layuning pangrelihiyon, pangkawanggawa, o pang-edukasyon.
+(4) Hindi dapat magpatibay ng batasna magkakaloob ng ano mang pagkalibre sa buwis ng walang pagsang-ayon ng mayorya ng lahat ng mg Kagawad ng Kongreso.

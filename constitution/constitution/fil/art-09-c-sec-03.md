@@ -1,0 +1,2 @@
+# Artikulo IX-C, Seksyon 3
+SEKSYON 3. Ang Komisyon sa Halalan ay maaaring magpasiya en banc o sa dalawang dibisyon, at dapat maglagda ng mga alituntunin ng pamamaraan nito upang mapadali ang pagpapasya sa mga kaso sa halalan, kabilang ang mga hidwaan bago iproklama ang nanalo. Ang lahat ng gayong mga kaso sa halalan ay dapat dinggin at pasyahan sa dibisyon, sa pasubaling ang mga motion sa rekonsiderasyon ng mga pasya ay dapat pasyahan ng Komisyon en banc.

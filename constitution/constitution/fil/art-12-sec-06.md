@@ -1,0 +1,2 @@
+# Artikulo XII, Seksyon 6
+SEKSYON 6. Ang paggamit ng ariarian ay may nauukol na tungkuling panlipunan, at lahat ng mga kinatawang pangkabuhayan ay dapat mag-ambag sa kabutihang panlahat. Dapat magkaroon ng karapatan ang bawat mamamayan at mga pribadong pangkat, kabilang ang mga korporasyon, na magmay-ari, magtatag at magpalakad ng mga negosyong pangkabuhayan, sa saklaw ng tungkulin ng Estado na itaguyod ang marapat na katarungan at manghimasok kapag hinihingi ang kabutihang panglahat.

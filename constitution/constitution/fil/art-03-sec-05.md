@@ -1,0 +1,2 @@
+# Artikulo III, Seksyon 5
+SEKSYON 5. Hindi dapat magbalangkas ng batas para sa pagtatatag ng relihiyon, o nagbabawal sa malayang pagsasagamit nito. Dapat ipahintulot magpakailanman ang malayang pagsasagamit at pagtatamasa ng pagpapahayag ng relihiyon at pagsamba nang walang pagtatangi o pamimili. Hindi dapat kailanganin ang pagsusulit pangrelihiyon sa pagsasagamit ng karapatang sibil o pampulitika.

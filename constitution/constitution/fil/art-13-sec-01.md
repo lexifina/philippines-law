@@ -1,0 +1,3 @@
+# Artikulo XIII, Seksyon 1
+SEKSYON 1. Dapat pag-ukulan ng Kongreso ng pinakamataas na priority ang pagsasabatas ng mga hakbangin na mangangalaga at magpapatingkad sa karapatan ng lahat ng mga mamamayan sa dignidad na pantao, magbabawas sa mga di pagkakapantay-pantay na panlipunan, pangkabuhayan, at pampulitika, at papawi sa mga di pagkakapantay-pantay na pagkalinangan sa pamamagitan ng pantay na pagpapalaganap ng kayamanan at kapangyarihang pampulitika para sa kabutihan ng lahat.
+Tungo sa mga mithiing ito, dapat regulahin ng Estado ang pagtatamo, pagmamay-ari, paggamit, at paglilipat ng ariarian at ng mga bunga nito.

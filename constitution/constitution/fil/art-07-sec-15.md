@@ -1,0 +1,2 @@
+# Artikulo VII, Seksyon 15
+SEKSYON 15. Ang isang Pangulo o Nanunungkulang Pangulo ay hindi dapat gumawa ng mga paghirang sa loob ng dalawang buwan kagyat bago sumapit ang susunod na halalang pampanguluhan at hanggang sa matapos ang kanyang taning ng panunungkulan, matangi sa mga pansamantalang paghirang sa mga katungkulang tagapagpaganap kung ang patuloy na mga pagka-bakante roon ay makapipinsala sa lingkurang pambayan o magsasapanganib sa kaligtasang pambayan.

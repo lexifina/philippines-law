@@ -1,0 +1,2 @@
+# Artikulo XVIII, Seksyon 19
+SEKSYON 19. Ang lahat ng mga ariarian, mga record, mga kagamitan, mga gusali, mga pasilidad, at iba pang mga ariarian ng alin mang tanggapan o kalupunan na binuwag o nireorganisa sa ilalim ng Proklamasyon Bilang 3 na may petsang Marso 25, 1986 o ng Konstitusyong ito ay dapat ilipat sa tanggapan o kalupunan na kinauukulan ng malaking bahagi ng mga kapangyarihan, mga gawain, at mga pananagutan nito.

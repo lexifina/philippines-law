@@ -1,0 +1,2 @@
+# Artikulo X, Seksyon 8
+SEKSYON 8. Ang taning na panahon ng panunungkulan ng mga halal na pinunong lokal, maliban sa mga pinuno ng baranggay na itatakda ng batas, ay dapat na tatlong taon at hindi makapanunungkulan ang sino mang gayong pinuno nang mahigit sa tatlong magkakasunod na taning ng panunungkulan. Ang kusang pagkakatalikod sa katungkulan sa ano mang tagal ng panahon ay hindi dapat ituring na pagkauntol sa pagpapatuloy ng kanyang paglilingkod para sa buong taning na panahon ng panunungkulan na pinaghalalan sa kanya.

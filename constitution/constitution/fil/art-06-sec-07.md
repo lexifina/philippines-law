@@ -1,0 +1,3 @@
+# Artikulo VI, Seksyon 7
+SEKSYON 7. Ang mga Kagawad ng Kapulungan ng mga Kinatawan ay dapat ihalal para sa taning ng tatlong taon na magsisimula, matangi kung may naiibang itinatadhana ang batas, sa katanghalian ng ikatatlumpung araw ng Hunyo na sumusunod sa pagkahala sa kanila.
+Hindi dapat manungkulan ang sino mang Kagawad ng Kapulungan ng mga Kinatawan nang mahigit sa tatlong magkakasunod na taning ng panunungkulan. Ang boluntaryong pagtalikod sa katungkulan sa ano mang tagal ng panahon ay hindi dapat ituring na pagkaputol sa pagpapatuloy ng kanyang paglilingkod para sa buong taning ng panahon ng panunungkulan sa pinaghalalan sa kanya.

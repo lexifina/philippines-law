@@ -1,0 +1,2 @@
+# Artikulo IX-D, Seksyon 4
+SEKSYON 4. Ang Komisyon ay dapat magharap sa Pangulo at sa Kongreso, sa loob ng panahong itinatakda ng batas, ng taunang ulat sa sumasaklaw sa kalagayan at pagpapakilos sa pananali ng Pamahalaan, ng mga bahagi, mga sangay, at mga instrumentalidad niyon, kasama ang mga korporasyong ari o kontrolado ng pamahalaan, at mga entity na di-pampamahalaan, batay sa audit nito at magtagubilin ng mga hakbangin na kinakailangan upang mapag-ibayo ang kakayahan at pagkamabisa ng mga ito. Ito ay dapat magharap ng iba pang mga ulat na maaaring kailanganin ng batas.

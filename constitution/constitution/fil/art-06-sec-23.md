@@ -1,0 +1,3 @@
+# Artikulo VI, Seksyon 23
+SEKSYON 23. (1) Ang Kongreso, sa pamamagitan ng botong dalawang katlo ng dalawang Kapulungan na magkasamang natitipon sa sesyon sa magkahiwalay na pagboto, ay may tanging kapangyarihang magpahayag ng pag-iral ng kalagayang digma.
+(2) Sa mga panahon ng digma o iba pang pambansang kagipitan, Ang Kongreso, sa pamamagitan ng batas, ay maaaring magpahintulot sa Pangulo, sa isang natatakdaang panahon at sa ilalim ng mga paghihigpit na maaaring ilagda nito, na gumamit ng mga kapangyarihang kinakailangan at naaangkop upang isagawa ang idiniklarang pambansang patakaran. Matangi kung bawiin nang lalong maaga sa pamamagitan ng kapasyahan ng Kongreso, ang gayong kapangyarihan ay mawawala sa susunod na pagtitindig ng pulong.

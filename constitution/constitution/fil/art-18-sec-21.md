@@ -1,0 +1,2 @@
+# Artikulo XVIII, Seksyon 21
+SEKSYON 21. Dapat magtadhana ang Kongreso ng mabisang pamamaraan at sapat na mga remedyo para sa panunumbalik sa Estado ng lahat ng mga lupaing aring-bayan at mga karapatang real na kaugnay niyon na nakuha nang labag sa Konstitusyon o sa mga batas sa lupaing pambayan, o sa pamamagitan ng corrupt practices. Hindi dapat ipahintulot ang paglilipat o disposisyon ng gayong mga lupain o mga karapatang real hangga't hindi lumilipas ang isang taon mula sa ratipikasyon ng Konstitusyong ito.

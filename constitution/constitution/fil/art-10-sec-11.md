@@ -1,0 +1,2 @@
+# Artikulo X, Seksyon 11
+SEKSYON 11. Ang Kongreso ay maaaring lumikha sa pamamagitan ng batas ng tanging mga metropolitan sa subdibisyong pulitikal na sasailalim ng isang plebisito ayon sa itinatakda sa Seksyon 4 nito. Dapat manatili sa nakapaloob na mga lungsod at mga bayan ang kanilang saligang pang-awtonomiya at dapat na may karapatan sa kanilang sariling tagapagpaganap lokal at mga kapulungang tagapagbatas. Ang hurisdiksyon ng awtoridad metropolitan na lilikhain sa gayong paraaan ay dapat itakda sa mga pangunahing lingkuran na nangangailangan ng koordinasyon.

@@ -1,0 +1,2 @@
+# Artikulo X, Seksyon 12
+SEKSYON 12. Ang mga lungsod na sukdulang urban gaya ng pagkakatakda ng batas, at ang mga bumubuong lungsod na ang mga karta ay nagbabawal sa kanilang mga botante na bumoto para sa mga halal na pinuno ng lalawigan, ay dapat maging malaya sa lalawigan. Ang mga botante ng mga bumubuong lungsod na nakapaloob sa isang lalawigan, na ang mga karta ay hind nagtataglay ng gayong pagbabawal, ay hindi dapat alisan ng kanilang karapatang bumoto para sa mga halal na pinuno ng lalawigan.

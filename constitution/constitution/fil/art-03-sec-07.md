@@ -1,0 +1,2 @@
+# Artikulo III, Seksyon 7
+SEKSYON 7. Dapat kilalanin ang karapatan ng taong-bayan na mapagbatiran hinggil sa mga bagay-bagay na may kinalaman sa tanan. Ang kaalaman sa mga opisyal na rekord, at sa mga dokumento at papeles tungkol sa mga opisyal na gawain, transaksyon, o pasya, gayon din sa mga datos sa pananaliksik ng pamahalaan na pinagbabatayan ng patakaran sa pagpapaunlad ay dapat ibigay sa mamamayan sa ilalim ng mga katakdaang maaaring itadhana ng batas.

@@ -1,0 +1,2 @@
+# Artikulo VI, Seksyon 12
+SEKSYON 12. Ang lahat ng mga Kagawad ng Senado at ng Kapulungan ng mga Kinatawan, sa simula ng panunungkulan, ay dapat na magsagawa ng ganap na pagsisiwalat ng kanilang mga interes na pampananalapi at pangnegosyo. Dapat ipabatid nila sa kinauukulang Kapulungan ang maaaring umusbong na salungat na interes sa paghaharap ng isang panukalang pagsasabatas na sila ang may- akda.

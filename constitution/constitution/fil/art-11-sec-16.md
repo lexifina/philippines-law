@@ -1,0 +1,2 @@
+# Artikulo XI, Seksyon 16
+SEKSYON 16. Hindi maaaring magkaloob, ng tuwiran o di-tuwiran, ng ano mang pautang, garantiya, o iba pang uri ng kaluwagang pampananalapi para sa alin mang layuning pangnegosyo ang alin mang bangko o institusyong pampananalapi na ari o kontrolado ng pamahalaan sa Pangulo, Pangalawang Pangulo, sa mga Kagawad ng Gabinete, ng Kongreso, ng Kataaastaasang Hukuman, at ng mga Komisyong Konstitusyonal, sa Ombudsman, o sa alin mang bahay-kalakal o entity na mayroon silang controlling interest, sa panahon ng kanilang panunungkulan.

@@ -1,0 +1,2 @@
+# Artikulo X, Seksyon 15
+SEKSYON 15. Dapat lumikha ng mga rehiyong autonomous sa Muslim Mindanao at sa mga Cordillera na binubuo ng mga lalawigan, mga lungsod, at mga bayan, at mga lawak heograpiko na may panlahat at namumukod na manang kasaysayan at kalinangan, mga instrukturang pangkabuhayan at panlipunan at iba pang nauugnay na mga katangian alinsunod sa balangkas ng Konstitusyong ito, at ng kataaas-taasang kapangyarihan ng bansa ayon gayon din ang karangalang teritoryal ng Republika ng Pilipinas.

@@ -1,0 +1,3 @@
+# Artikulo XVIII, Seksyon 27
+SEKSYON 27. Ang Konstitusyong ito ay dapat kagyat na magkabisa sa sandaling maratipikahan ng mayoryang boto sa isang plebesito na itinawag para sa layuning iyon at dapat pumalit sa lahat ng naunang mga Konstitusyon.
+Ang sinundang panukalang Konstitusyon ng Republika ng Pilipinas ay pinagtibay ng Komisyong Konstitusyonal ng 1986 noong ikalabindalawang araw ng Oktubre, Labinsiyam na raan at walumpu't anim, at nilagdaan nang naaayon noong ikalabinlimang araw ng Oktubre, Labinsiyam na raam at walumpu't anim sa Plenary Hall, National Government Center, Lungsod Quezon, ng mga Komisyoner na lumagda dito.

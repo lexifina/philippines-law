@@ -1,0 +1,3 @@
+# Artikulo XVII, Seksyon 2
+SEKSYON 2. Ang mga susog sa Konstitusyong ito ay maaari ring tuwirang ipanukala sa pangunguna ng mga taong-bayan sa pamamagitan ng petisyon ng labindalawang bahagdan man lamang ng kabubuang bilang ng mga rehistradong manghahalal, kinakailangang katawanin ang bawat purok lehislatibo ng tatlong bahagdan man lamang nga mga rehistradong manghahalal niyon. Hindi dapat pahintulutan ang ano mang susog sa ilalim ng seksyong ito sa loob ng limang taon kasunod ng ratipikasyon ng Konstitusyong ito ni nang malimit kaysa sa minsan tuwing limang taon pagkatapos noon.
+Dapat magtadhana ng batas ang Kongreso ukol sa pagkakatuparan ng paggamit ng karapatang ito.

@@ -1,0 +1,4 @@
+# Artikulo VIII, Seksyon 7
+SEKSYON 7. (1) Hindi dapat mahirang na Kagawad ng Kataastaasang Hukuman o ng alinmang nakabababang hukumang kolehiyado ang sino magn tao matangi kung siya ay katutubong ipinanganak na mamamayan ng Pilipinas. Ang isang Kagawad ng Kataastaasang Hukuman ay kinakailangang apatnapung taon man lamang ang gulang, at kinakailangang sa loob ng labinlimang taon o higit pa ay naging hukom ng isang nakabababang hukuman o nag-practice bilang abogado sa Pilipinas.
+(2) Dapat magtakda ang Kongreso ng mga katangian nga mga hukom ng mga nakabababang hukuman, ngunit hindi maaaring mahirang na hukom ang sino mang tao matangi kung siya ay isang mamamayan ng Pilipinas at kabilang sa Philippine Bar.
+(3) Ang isang kagawad ng hukuman ay kinakailangang nag-aangkin ng subok na kakayahan, kalinisang-budhi, katapatan, at malayang pag-iisip.

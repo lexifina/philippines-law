@@ -1,0 +1,3 @@
+# Artikulo V, Seksyon 2
+SEKSYON 2. Dapat magtakda ang Kongreso ng isang sistema para maseguro ang pagiging sekreto at sagrado ng mga balota at gayon din ng isang sistema para sa pagbotong liban ng mga kwalipikadong Pilipino na nasa ibang bansa.
+Para sa mga taong may kapansanan at mga hindi marunong bumasa at sumulat, ang Kongreso ay dapat bumalangkas ng isang pamamaraan na hindi na kakailanganin ang tulong ng mga ibang tao. Hanggang sumapit ang panahong iyon, sila ay pahihintulutang bumoto sa ilalim ng umiiral na mga batas at ng mga tuntuning maaaring ihayag ng Komisyon ng Halalan upang maprotektahan ng pagiging sekreto ng balota.

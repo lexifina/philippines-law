@@ -1,0 +1,2 @@
+# Artikulo VI, Seksyon 13
+SEKSYON 13. Ang isang Senador o Kagawad ng Kapulungan ng mga Kinatawan ay hindi maaaring humawak sa panahon ng kanyang panunungkulan ng ano mang ibang katungkulan o pagkaka-empleyado sa pamahalaan, o sa alin mang bahagi, sangay, instrumentalidad nito, kabilang ang mga korporasyong ari o kontrolado ng pamahalaan o mga subsidiary nito, nang hindi magbibitiw sa kanyang katungkulan. Hindi rin siya dapat mahirap sa alin mang katungkulan na maaaring nalikha o naragdagan ang sahod sa loob ng taning na panahon ng panunungkulan na pinaghalalan sa kanya.

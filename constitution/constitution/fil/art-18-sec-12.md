@@ -1,0 +1,2 @@
+# Artikulo XVIII, Seksyon 12
+SEKSYON 12. Sa loob ng isang taon pagkaraang maratipikahan ang Konstitusyong ito, ang Kataastaasang Hukuman ay kinakailangang maglagda ng isang sistematikong plano upang mapadali ang pagpapasya o resolusyon sa mga kaso o mga bagay-bagay na nabibimbin sa Kataastaasang Hukuman o sa mga nakabababang hukuman bago magkabisa ang Konstitusyong ito. Dapat magpasunod ng katularing plano para sa lahat ng mga tanging hukuman at mga kalupunang mala-panghukuman.

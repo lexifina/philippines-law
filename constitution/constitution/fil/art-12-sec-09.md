@@ -1,0 +1,3 @@
+# Artikulo XII, Seksyon 9
+SEKSYON 9. Maaaring magtatag ang Kongreso ng isang malayang sangay ng ekonomiya at pagpaplano na pamumunuan ng Pangulo, na dapat magtagubilin sa Kongreso matapos makipagsanggunian sa angkop na mga sangay pambayan, sa iba't ibang pribadong sektor, at sa mga unit ng pamahalaang lokal, at magsakatuparan ng patuluyan, pinag-isa at magkakaugnay na mga programa at patakaran para sa mga pagpapaunlad ng bansa.
+Hangga't ang Kongreso ay hindi nagtatakda ng naiiba, dapat manungkulan ang Pambansang Pangasiwaan sa Ekonomiya at Pagpapaunlad bilang malayang sangay sa pagpaplano ng pamahalaan.

@@ -1,0 +1,3 @@
+# Artikulo XI, Seksyon 8
+SEKSYON 8. Ang Ombudsman at ang kanyang Deputy ay dapat na mga katutubong ipinanganak na mamamayan ng Pilipinas, at sa panahon ng pagkahirang sa kanila ay may apatnapung taong gulang man lamang, kinikilala sa pagkamatapat at sariling pag-iisip, at kabilang sa Philippine Bar, at hindi naging kandidato sa ano mang katungkulang halal sa sinundang nakalipas na halalan. Ang Ombudsman ay kinakailangang naging isang hukom o nag- practice bilang abogado sa Pilipinas sa loob ng sampung taon o mahigit pa.
+Sa panahon ng kanilang panunungkulan, sila ay dapat sumailalim ng mga diskwalipikasyon at mga pagbabawal na tulad ng itinatadhana sa Sekyon 2, Artikulo X1-A ng Konstitusyong ito.

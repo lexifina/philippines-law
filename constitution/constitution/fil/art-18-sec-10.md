@@ -1,0 +1,2 @@
+# Artikulo XVIII, Seksyon 10
+SEKSYON 10. Ang lahat ng mga hukumang umiiral sa panahon ng ratipikasyon ng Konstitusyong ito ay patuloy na tutupad ng kanilang hurisdiksyon, hangga't hindi nagtatakda ng naiiba ang batas. Ang mga tadhana ng umiiral na mga Alituntunin ng Hukuman, mga aktang panghukuman, at mga batas procedural na hindi salungat sa Konstitusyong ito ay mananatiling ipinatutupad hangga't sinususugan o pinagwawalang-bisa ng Kataastaasang Hukuman o Kongreso.

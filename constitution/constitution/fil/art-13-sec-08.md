@@ -1,0 +1,2 @@
+# Artikulo XIII, Seksyon 8
+SEKSYON 8. Dapat maglaan ang Estado ng mga insentibo sa mga may-ari ng lupa sa pamumuhunan ng tinanggap na kabayaran sa programang sa repormang pansakahan upang itaguyod ang industriyalisasyon, lumikha ng mga hanapbuhay, isapribado ang mga negosyo ng sektor publiko. Ang mga kasangkapang pampananalapi na ginamit na kabayaran sa kanilang mga lupain ay dapat tanggaping equity sa kanilang piniling mga negosyo.

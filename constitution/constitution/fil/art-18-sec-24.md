@@ -1,0 +1,2 @@
+# Artikulo XVIII, Seksyon 24
+SEKSYON 24. Dapat lansagin ang mga pribadong sundalo at iba pang mga armadong pangkat na hindi kinikilala ng awtoridad na itinatag gaya ng nararapat. Ang lahat ng pwersang para-militar, kabilang ang Civilian Home Defense Forces na hindi naaayon sa armadong hukbo ng mga mamamayan sa itinatag ng Konstitusyong ito ay dapat buwagin, o gawin, saan man naaangkop, na mga hukbong regular.

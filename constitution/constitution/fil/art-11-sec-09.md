@@ -1,0 +1,2 @@
+# Artikulo XI, Seksyon 9
+SEKSYON 9. Ang Ombudsman at ang kanyang Deputy ay dapat hirangin ng Pangulo mula sa talaan ng anim man lamang na pagpipilian na inihanda ng Judicial and Bar Council, at mula sa talaan ng tatlong pagpipilian para sa bawat bakante pagkaraan niyon. Hindi dapat kailanganin sa mga paghirang na iyon ang ano mang kumpirmasyon. Ang lahat ng mga bakante ay dapat punan sa loob ng tatlong buwan matapos mabakante ang mga iyon.

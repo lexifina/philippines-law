@@ -1,0 +1,2 @@
+# Artikulo XIV, Seksyon 10
+SEKSYON 10. Napakahalaga ng agham at teknolohiya sa pambansang pag- unlad at pagsulong. Dapat mag-ukol ng priority ang Estado sa pananaliksik at pagbubuo, imbensyon, inobasyon, at sa pagpapasagamit ng mga ito; at sa edukasyon, pagsasanay at mga lingkurang pang-agham at panteknolohiya. Dapat suportahan nito ang mga kakayahang siyentipiko at teknolohikal na katutubo, angkop at umaasa sa sariling kakayahan at ang kanilang kabagayan sa mga sistemang pamproduksyon at pambansang kapamuhayang pambansa.

@@ -1,0 +1,5 @@
+# Artikulo III, Seksyon 12
+SEKSYON 12. (1) Ang sino mang tao na sinisiyasat dahil sa paglabag ay dapat magkaroon ng karapatang mapatalastasan ng kaniyang karapatang magsawalang-kibo at magkaroon ng abogadong may sapat na kakayahan at malaya na lalong kanais-nais kung siya ang maypili. Kung hindi niya makakayanan ang paglilingkod ng abogado, kinakailangang pagkalooban siya ng isa. Hindi maiuurong ang mga karapatang ito maliban kung nakasulat at sa harap ng abogado.
+(2) Hindi siya dapat gamitan ng labis na pagpapahirap, pwersa, dahas, pananakot, pagbabanta, o ano mang paraaan na pipinsala sa kanyang malayang pagpapasya. Ipinagbabawal ang mga lihim kulungan, solitaryo, ingkomunikado, o iba pang katulad ng anyo ng detensyon.
+(3) Hindi dapat tanggaping ebidensya laban sa kanya ang ano mang pagtatapat o pag-amin na nakuha nang labag sa seksyong ito o sa seksyong labing-pito.
+(4) Dapat magtadhana ang batas ng mga kaparusahang penal at sibil sa mga paglabag sa seksyong ito at gayon din ng bayad-pinsala at rehabilitasyon sa mga biktima ng labis na mga paghihirap o katulad ng mga nakagawian, at sa kanilang mga pamilya.

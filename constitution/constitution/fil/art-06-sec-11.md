@@ -1,0 +1,2 @@
+# Artikulo VI, Seksyon 11
+SEKSYON 11. Ang isang Senador o Kagawad ng Kapulungan ng mga Kinatawan sa lahat ng mga paglabag na may parusang pagkabilanggong hindi hihigit sa anim na taon, ay dapat na may pribilehiyo laban sa pagkaaresto habang may sesyon ang Kongreso. Ang isang Kagawad ay hindi dapt tanungin o papanagutin sa alin mang ibang lugar dahil sa ano mang talumpati o debate sa Kongreso o sa alin mang komite nito.

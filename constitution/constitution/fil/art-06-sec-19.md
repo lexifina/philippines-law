@@ -1,0 +1,2 @@
+# Artikulo VI, Seksyon 19
+SEKSYON 19. Ang mga Hukumang Panghalalan at ang Komisyon ng Paghirang ay dapat buuin sa loob ng tatlumpung araw makaraang matatag ang Senado at ang Kapulungan ng mga Kinatawan sa pagkakahalal ng Pangulo ng Senado at ng Speaker. Ang Komisyon sa Paghirang ay dapat magpulong sa panahon lamang na may sesyon ang Kongreso, sa tawag ng Tagapangulo nito o ng nakararami sa mga kagawad nito, upang tuparin ang mga kapangyarihan at tungkulin na ipinagkaloob dito.

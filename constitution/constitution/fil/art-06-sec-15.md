@@ -1,0 +1,2 @@
+# Artikulo VI, Seksyon 15
+SEKSYON 15. Ang Kongreso ay dapat magsimula ng pulong minsan isang taon sa ikaapat na Lunes ng Hulyo ukol sa regular na sesyon nito, matangi kung may ibang petsang itakda ang batas, at dapat magpatuloy na nagsesesyon sa loob ng tiyak na bilang ng mga araw na maaari nitong itakda hanggang sa tatlumpung araw bago magbukas ang susunod na regular na sesyon na ito, hindi kasama ang Sabado, mga Linggo, at mga pista opisyal. Ang Pangulo ay maaaring tumawag ng tanging sesyon sa ano mang oras.

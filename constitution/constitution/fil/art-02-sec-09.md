@@ -1,0 +1,2 @@
+# Artikulo II, Seksyon 9
+SEKSYON 9. Dapat itaguyod ng Estado ang makatwiran at dinamikong kaayusang panlipunan na titiyak sa kasaganaan at kasarinlan ng bansa at magpapalaya sa sambayanan laban sa kahirapan sa pamamagitan ng mga patakarang nagtatakda ng sapat na mga lingkurang panlipunan, nagtataguyod ng pagkakataon na magkahanapbuhay ang lahat, umaangat ng istandard ng pamumuhay at ng lalong mainam na uri ng buhay para sa lahat.

@@ -1,0 +1,3 @@
+# Artikulo XIII, Seksyon 6
+SEKSYON 6. Dapat ipatupad ng Estado ang mga simulain ng repormang pansakahan o stewardship kailanma't mapapairal nang naaalinsunod sa batas sa pamamahagi o paggamit ng iba pang mga likas na kayamanan, kasama ang mga lupaing pambayan na angkop sa pagsasaka sa ilalim ng pamumuwisan o konsesyon, batay sa mga nananahanan, at mga karapatan mga katutubong mga pamayanan sa kanilang minanang lupain.
+Maaaring ipanahanan ng Estado ang mga magsasakang walang lupa at mga manggagawa sa bukid sa sarili nitong mga lupaing pansakahan na ipamahagi sa kanila sa paraang itinakda ng batas.

@@ -1,0 +1,2 @@
+# Artikulo XVI, Seksyon 7
+SEKSYON 7. Ang Estado ay dapat maglaan ng kagyat at sapat na pangangalaga, mga benepisyo, at iba pang mga anyo ng tulong sa mga beterano ng digmaan at mga beterano ng mga kampanyang militar, kanilang mga balo at mga naulila. Dapat ilaan ang mga pondo para rito at ang nararapat na pagsasaalang-alang ay dapat ipagkaloob sa kanila sa disposisyon ng mga pambayang lupaing sakahan at, sa nararapat na mga kalagayan, sa pagsasagamit ng mga likas na kayamanan.

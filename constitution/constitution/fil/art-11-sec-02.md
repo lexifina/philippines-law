@@ -1,0 +1,2 @@
+# Artikulo XI, Seksyon 2
+SEKSYON 2. Ang Pangulo, Pangalawang Pangulo, ang mga Mahistrado ng Kataastaasang Hukuman, ang mga Kagawad ng Komisyong Konstitusyonal, at ang Ombudsman ay maaaring alisin sa katungkulan sa pamamagitan ng impeachment, at pagkahatol doon sa tandisang paglabag sa konstitusyon, pagtataksil, pagpapasuhol, graft at corruption, iba pang mabibigat na krimen, o pagkakanulo sa pagtitiwala ng bayan. Ang lahat ng iba pang mga pinuno at kawaning pambayan ay maaaring alisin sa katungkulan ayon sa itinatadhana ng batas subalit hindi sa pamamagitan ng impeachment.

@@ -1,0 +1,2 @@
+# Artikulo II, Seksyon 12
+SEKSYON 12. Kinikilala ng Estado ang kabanalan ng buhay pampamilya at dapat pangalagaan at patatagin ang pamilya bilang isang saligang institusyon ng lipunan. Dapat nitong pangalagaan kapwa ang buhay ng ina at ang buhay ng sanggol sa sinapupunan mula sa paglilihi. Ang likas at pangunahing karapatan at tungkulin ng mga magulang sa pagmumulat ng kabataan para sa kahusayang sibiko at pagpapaunlad ng karakter na moral ay dapat tumanggap ng tangkilik ng Pamahalaan.

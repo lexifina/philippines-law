@@ -1,0 +1,2 @@
+# Artikulo VII, Seksyon 9
+SEKSYON 9. Kailanman at may bakante sa katungkulan ng Pangalawang Pangulo sa taning na panahon ng panunungkulan na pinaghalalan sa kanya, ang Pangulo ay dapat magnomina ng isang Pangalawang Pangulo mula sa mga kagawad ng Senado at ng Kapulungan ng mga Kinatawan na dapat manungkulan sa sandaling makumpirmahan ng nakararaming boto ng lahat ng mga kagawad ng dalawang Kapulungan ng Kongreso sa magkahiwalay na pagboto.

@@ -1,0 +1,3 @@
+# Artikulo XII, Seksyon 14
+SEKSYON 14. Dapat magtaguyod ang Estado ng patuluyang pagpapaunlad ng isang pambansang pagpipisan ng talino ng mga Pilipinong scientist, mga mamumuhunan, mga propesyonal, mga manager, mataas na kaantasan ng laang-bisig na teknikal at mga bihasang manggagawa at mga artisan sa lahat ng mga larangan. Dapat magtaguyod ang Estado ng angkop na teknolohiya at mag-regula ng paglilipat ng teknolohiya para sa kapakinabangan ng bansa.
+Dapat ilaan lamang sa mga mamamayang Pilipino ang pag-practice ng lahat ng mga propesyon sa Pilipinas, matangi sa mga kalagayang itinatakda ng batas.
