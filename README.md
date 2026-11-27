@@ -9,9 +9,9 @@ The law of the Philippines as a git history: one file per article or section, on
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the Philippines' national law, which global-law reads at `philippines/national/acts/`.
 
-**What is in it now:** the 1987 Constitution and 18,392 laws, each as made, in one version, from Act No. 1 (in force 12 September 1900) to Republic Act No. 12322 (21 August 2026): 10,627 Republic Acts, 3,132 Acts of the Philippine Commission and Legislature, 1,641 Executive Orders, 1,491 Presidential Decrees, 865 Batas Pambansa and 636 Commonwealth Acts. [`data/laws.csv`](data/laws.csv) lists every law with the days it was enacted, published and took effect.
+**What is in it now:** the 1987 Constitution, the Civil Code (1950, with Article 2 as amended in 1987), the Family Code (1988, with Article 39 as amended in 1998), the Rules of Court (1964, with the 1989 Rules on Evidence) and 18,392 other laws, each as made, in one version, from Act No. 1 (in force 12 September 1900) to Republic Act No. 12322 (21 August 2026): 10,627 Republic Acts, 3,132 Acts of the Philippine Commission and Legislature, 1,641 Executive Orders, 1,491 Presidential Decrees, 865 Batas Pambansa and 636 Commonwealth Acts. [`data/laws.csv`](data/laws.csv) lists every law with the days it was enacted, published and took effect.
 
-Most acts are in `<kind>/<year>/<number>/`, one file per provision (`pd/1974/442/art-001.md` is Article 1 of the Labor Code, Presidential Decree No. 442); the Constitution is in [`constitution/constitution/`](constitution/constitution/). [`data/paths.json`](data/paths.json) gives every act's folder; before 10 November 2026 each folder was named by the act's id (`labor-code/`), and `git log --follow`, `git blame` and `tools/on.py` read both names.
+Most acts are in `<kind>/<year>/<number>/`, one file per provision (`pd/1974/442/art-001.md` is Article 1 of the Labor Code, Presidential Decree No. 442); the Constitution is in [`constitution/constitution/`](constitution/constitution/), the Rules of Court in [`rules-of-court/`](rules-of-court/). [`STRUCTURE.md`](STRUCTURE.md) lists every folder. [`data/paths.json`](data/paths.json) gives every act's folder; before 10 November 2026 each folder was named by the act's id (`labor-code/`), and `git log --follow`, `git blame` and `tools/on.py` read both names.
 
 The text is in English, as the Supreme Court E-Library and the Official Gazette print it, their typing errors included; chapter and article headings, signature blocks and footnotes are left out.
 
@@ -66,15 +66,15 @@ Each law's commit is credited to the law itself (`Presidential Decree No. 442`),
 
 - **Amendments.** Each law is its text as made. An amending law is its own folder; the act it amends keeps its original wording, so a file is not the text in force today. The publishers print laws as made and publish no dated consolidations.
 - **Repeals.** A repealed law stays in the record as made; nothing marks it repealed.
-- **The Civil Code and the Family Code**, and any page that prints editorial amendment notes ("As amended by ..."): the texts found mix the original wording with later amendments.
+- **Pages that print editorial amendment notes** ("As amended by ..."): the texts found mix the original wording with later amendments. The Civil Code and the Family Code are built from such pages only where the notes say exactly what changed and when; the 1997 Rules of Civil Procedure and the 2000 Rules of Criminal Procedure, which the E-Library prints "as amended" with no notes, are not here.
 - **Laws whose day cannot be worked out** from their own text and the publication cited.
-- **Implementing rules, local ordinances and case law.**
+- **Implementing rules and local ordinances.** Supreme Court decisions are in the private companion repository lexifina/philippines-law-caselaw.
 
 ## Sources
 
 | Source | Kind | Past versions | Notes |
 | --- | --- | --- | --- |
-| [Supreme Court E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/2), The Bookshelf | Laws as made: Acts, Commonwealth Acts, Republic Acts, Presidential Decrees, Batas Pambansa, Executive Orders | no, one text per law | Every law but two; the publication each page cites dates the law. The official printed copy prevails over the E-Library's text |
+| [Supreme Court E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/2), The Bookshelf | Laws as made: Acts, Commonwealth Acts, Republic Acts, Presidential Decrees, Batas Pambansa, Executive Orders | no, one text per law | Every law but two, and the Rules of Court; the publication each page cites dates the law. The official printed copy prevails over the E-Library's text |
 | [Official Gazette](https://www.officialgazette.gov.ph) | The 1987 Constitution and the Data Privacy Act of 2012 | no | Read through [Internet Archive](https://web.archive.org/) copies of its pages |
 
 ## Licence

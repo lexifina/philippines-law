@@ -1,0 +1,25 @@
+{
+  "corpus": "ph/national/acts",
+  "name": "Philippine law: the 1987 Constitution, statutes as made (Acts, Commonwealth Acts, Republic Acts, Presidential Decrees, Batas Pambansa, Executive Orders), the Civil and Family Codes and the Rules of Court",
+  "label": "Philippines",
+  "language": "en",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Enacted",
+      "Published",
+      "Source",
+      "Kind"
+    ],
+    "time": "12:00 Asia/Manila (UTC+8); before 1970, 1970-01-01 plus one second per commit"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the law that made the change (e.g. \"Republic Act No. 386\"); the Supreme Court for the Rules of Court",
+  "layout": "<kind>/<year in force>/<number>/ (data/paths.json); constitution/constitution/; rules-of-court/rule-NNN/",
+  "sources": [
+    "https://elibrary.judiciary.gov.ph",
+    "https://www.officialgazette.gov.ph"
+  ]
+}
