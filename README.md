@@ -9,7 +9,7 @@ The law of the Philippines as a git history: one file per article or section, on
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the Philippines' national law, which global-law reads at `philippines/national/acts/`.
 
-**What is in it now:** the 1987 Constitution, the Civil Code (1950, with Article 2 as amended in 1987), the Family Code (1988, with Article 39 as amended in 1998), the Rules of Court (1964, with the 1989 Rules on Evidence) and 18,396 other laws, each as made, in one version, from Act No. 1 (in force 12 September 1900) to Republic Act No. 12322 (21 August 2026): 10,631 Republic Acts, 3,132 Acts of the Philippine Commission and Legislature, 1,641 Executive Orders, 1,491 Presidential Decrees, 865 Batas Pambansa and 636 Commonwealth Acts. [`data/laws.csv`](data/laws.csv) lists every law with the days it was enacted, published and took effect.
+**What is in it now:** the 1987 Constitution, the Civil Code (1950, with Article 2 as amended in 1987), the Family Code (1988, with Article 39 as amended in 1998), the Rules of Court (1964, with the 1989 Rules on Evidence) and 19,187 other laws, each as made, in one version, from Act No. 1 (in force 12 September 1900) to Republic Act No. 12322 (21 August 2026): 11,422 Republic Acts, 3,132 Acts of the Philippine Commission and Legislature, 1,641 Executive Orders, 1,491 Presidential Decrees, 865 Batas Pambansa and 636 Commonwealth Acts. [`data/laws.csv`](data/laws.csv) lists every law with the days it was enacted, published and took effect.
 
 Most acts are in `<kind>/<year>/<number>/`, one file per provision (`pd/1974/442/art-001.md` is Article 1 of the Labor Code, Presidential Decree No. 442); the Constitution is in [`constitution/constitution/`](constitution/constitution/), the Rules of Court in [`rules-of-court/`](rules-of-court/). [`STRUCTURE.md`](STRUCTURE.md) lists every folder. [`data/paths.json`](data/paths.json) gives every act's folder; before 10 November 2026 each folder was named by the act's id (`labor-code/`), and `git log --follow`, `git blame` and `tools/on.py` read both names.
 
@@ -50,7 +50,7 @@ Each commit is dated at noon, Asia/Manila, on the day the law took effect, and c
 - "upon approval": the day it was approved; for a law approved from 29 December 1986, the day of its first publication, as the Supreme Court held in Tañada v. Tuvera that publication cannot be dispensed with;
 - "fifteen days after publication", or another period: counted from the publication the E-Library cites, in the Official Gazette or in newspapers as the clause requires;
 - a stated date, or a period after approval: that day. The Constitution is dated by its ratification, 2 February 1987;
-- git cannot store dates before 1970, so the 9,728 laws in force earlier are dated from 1970-01-01, one second apart, with the real day in `In-force:`. Ask for a date with `tools/on.py`, not `git log --before`.
+- git cannot store dates before 1970, so the 9,957 laws in force earlier are dated from 1970-01-01, one second apart, with the real day in `In-force:`. Ask for a date with `tools/on.py`, not `git log --before`.
 
 Each law's commit is credited to the law itself (`Presidential Decree No. 442`), with an e-mail address that cannot exist; the committer is Lexifina. An amending law is its own act, so no commit is credited to a later law.
 
