@@ -19,13 +19,18 @@ A law quotes the provisions it amends. A section of the amending act and a secti
 rewrites are both "SEC. 12", and a reader counting lines sees two. A designation inside a quotation
 is not a second series in this law, so quotation marks are tracked across each file.
 
+A folder may carry the second level in its file names instead. The 1987 Constitution does:
+`art-02-sec-05.md` is Article II's section 5, and Article IX restarts its sections in each of its
+four sub-articles, `art-09-a-sec-01.md` onward. Counting those files by numeral alone would make a
+gap out of every restart, so each series is checked on its own.
+
 For every law folder this reports:
 
   restart   a file holds a second "Section 1" after its own provision: the folder has two numbering
             series and the scheme can address one of them. This is the only failure.
   duplicate the same numeral is stated in two or more files
-  gap       a numeral missing between the lowest and the highest, reported only in a law with one
-            series (in a law that restarts, a gap is an artefact of the restart and says nothing)
+  gap       a numeral missing between the lowest and the highest of its series, counted per series
+            so that an article's restart is not read as a gap
   held      a file that holds many provisions, listed after the restarts so that a file carrying a
             whole instrument is visible. Not a failure on its own: an appropriation act's first
             section can run to 100 KB and still be one section.
@@ -42,7 +47,7 @@ import sys
 from pathlib import Path
 
 SKIP = {'.git', 'data', 'tools', 'vulnerabilities', 'visualisations', 'results', 'img', '.github'}
-FILE = re.compile(r'^(sec|art)-(\d+)\.md$')
+FILE = re.compile(r'^(sec|art)-(\d+)(?:-(?:([a-z])-)?sec-(\d+))?\.md$')
 # The sources are not consistent about spacing: "SEC.2.", "SEC. 2.", "Section 2 .", "Sec. 2.-".
 # A dash is left out on purpose: a table of contents writes "Section 1 - Title" on every line.
 SEC = re.compile(r'^[\s#>*_]*(?:"|``|`)?\s*(?:SECTION|Section|Sec\.|SEC\.|sec\.)\s*(\d+)\s*(?:[A-Z])?\s*(?!\.\d)[.:]')
@@ -74,32 +79,54 @@ def stated(text: str, rx: re.Pattern) -> list[tuple[int, bool]]:
     return out
 
 
+def name_key(name: str) -> tuple[tuple, int, str, bool]:
+    """(series, numeral, the numeral as printed, the numeral is a section) from a file name.
+
+    `sec-071.md` is series ("sec",) numeral 71. `art-09-a-sec-05.md` is series
+    ("art", 9, "a") numeral 5: the Constitution restarts its section numbering in every
+    article, and in Article IX again in every sub-article, so the file name carries the
+    series and the folder already avoids the collision this check looks for.
+    """
+    m = FILE.match(name)
+    scheme, art, sub, sec = m.group(1), int(m.group(2)), m.group(3), m.group(4)
+    if sec is None:
+        return (scheme,), art, m.group(2), scheme == 'sec'
+    head = (scheme, art) if sub is None else (scheme, art, sub)
+    return head, int(sec), m.group(4), True
+
+
 def inspect(folder: Path, files: list[str]) -> dict:
-    scheme = FILE.match(files[0]).group(1)
-    rx = SEC if scheme == 'sec' else ART
-    own = {int(FILE.match(f).group(2)): f for f in files}
-    where: dict[int, set[str]] = {}
+    own: dict[tuple, dict[int, str]] = {}
+    for name in files:
+        head, n, _, _ = name_key(name)
+        own.setdefault(head, {})[n] = name
+    where: dict[tuple, dict[int, set[str]]] = {}
     restart: list[str] = []
     held = 0
     holding = ''
     for name in files:
+        head, n, _, is_sec = name_key(name)
+        rx = SEC if is_sec else ART
         seen = stated((folder / name).read_text(encoding='utf-8', errors='replace'), rx)
         if len(seen) > held:
             held, holding = len(seen), name
-        n = int(FILE.match(name).group(2))
         for num, quoted in seen:
             if quoted:
                 continue
-            where.setdefault(num, set()).add(name)
+            where.setdefault(head, {}).setdefault(num, set()).add(name)
             if num == 1 and n > 1:
                 restart.append(name)
-    lo, hi = min(own), max(own)
-    return {'law': folder.as_posix(), 'files': len(files), 'scheme': scheme,
-            'width': len(FILE.match(files[0]).group(2)), 'first': lo, 'last': hi,
+    every = [n for d in own.values() for n in d]
+    lo, hi = min(every), max(every)
+    gap: list[int] = []
+    for numbers in own.values():
+        width = range(min(numbers), max(numbers) + 1)
+        gap.extend(n for n in width if n not in numbers)
+    return {'law': folder.as_posix(), 'files': len(files), 'scheme': name_key(files[0])[0][0],
+            'width': len(name_key(files[0])[2]), 'first': lo, 'last': hi,
             'restart': sorted(set(restart)),
-            'duplicate': sorted(n for n, fs in where.items() if len(fs) > 1),
-            'held': held, 'holding': holding,
-            'gap': [] if restart else [n for n in range(lo, hi + 1) if n not in own]}
+            'duplicate': sorted({n for d in where.values() for n, fs in d.items() if len(fs) > 1}),
+            'held': held, 'holding': holding, 'gap': gap}
 
 
 def main() -> int:
